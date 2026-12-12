@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[60168,a=>{var b=a.i(7997),c=a.i(94966);a.s(["default",0,function(){return(0,b.jsx)(c.default,{})}])},56600,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/src/components/WardrobeHero.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/components/WardrobeHero.tsx","default");a.s(["default",0,b])},94966,a=>{var b=a.i(56600);a.n(b)}]})(),28004,function(a){a.n(a.i(60168))}];
+
+//# sourceMappingURL=src_0s5l2tovupulp._.js.map
